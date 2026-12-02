@@ -1,0 +1,40 @@
+{
+  "name": "elo-chat",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env services/web.mjs",
+    "build": "next build",
+    "start": "node --env-file-if-exists=.env services/web.mjs --production",
+    "chat": "node --env-file-if-exists=.env services/chat/main.mjs",
+    "bot": "node --env-file-if-exists=.env services/bot/main.mjs",
+    "client": "node --env-file-if-exists=.env clients/terminal.mjs",
+    "setup": "node scripts/setup.mjs",
+    "db:init": "node --env-file-if-exists=.env scripts/init-db.mjs",
+    "admin": "node --env-file-if-exists=.env scripts/admin.mjs",
+    "demo": "node --env-file-if-exists=.env scripts/demo.mjs",
+    "test": "node --test --test-concurrency=1 tests/*.test.mjs",
+    "typecheck": "tsc --noEmit",
+    "smoke": "node --env-file-if-exists=.env scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "next": "^16.0.0",
+    "pg": "^8.16.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "^5.9.3"
+  }
+}

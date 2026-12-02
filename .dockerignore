@@ -1,0 +1,11 @@
+node_modules
+.next
+.git
+.agents
+.codex
+.aws
+.env
+.env.*
+!.env.example
+certs
+*.pcap*
